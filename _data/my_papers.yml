@@ -1,3 +1,7 @@
+- authors: Mahmoud Abo Khamis, Xiao Hu, Hung Q. Ngo, Dan Suciu
+  title: "Instance-Sensitive Query Evaluation Algorithms"
+  arxiv-link: https://arxiv.org/abs/2612.09217
+  year: 2027
 - authors: Amir Shaikhha, Anna Herlihy, Hung Q. Ngo
   title: "Compiling Linear Datalog to SQL for Program Analysis"
   conf: IEEE/ACM International Symposium on Code Generation and Optimization (CGO)
