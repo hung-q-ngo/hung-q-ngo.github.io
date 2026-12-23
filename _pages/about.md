@@ -95,7 +95,7 @@ See [Publications](/publications/) for the full list.
 
 ## Some quotes
 
-<div class="quotes">
+<div class="quotes" id="quotes">
 {% for quote in site.data.quotes %}
   <figure class="quote">
     <img src="{{ quote.image | relative_url }}" alt="{{ quote.author }}" loading="lazy">
@@ -107,4 +107,33 @@ See [Publications](/publications/) for the full list.
     </div>
   </figure>
 {% endfor %}
+  <div class="quotes__nav" hidden>
+    <button type="button" class="quotes__btn" data-step="-1" aria-label="Previous quote">&lsaquo;</button>
+    <span class="quotes__count" aria-live="polite"></span>
+    <button type="button" class="quotes__btn" data-step="1" aria-label="Next quote">&rsaquo;</button>
+  </div>
 </div>
+
+<script>
+  (function () {
+    var box = document.getElementById("quotes");
+    if (!box) return;
+    var quotes = box.querySelectorAll(".quote");
+    var nav = box.querySelector(".quotes__nav");
+    var count = box.querySelector(".quotes__count");
+    if (quotes.length < 2) return;
+    var i = 0;
+    function show(n) {
+      i = (n + quotes.length) % quotes.length;
+      for (var k = 0; k < quotes.length; k++) quotes[k].hidden = (k !== i);
+      count.textContent = (i + 1) + " / " + quotes.length;
+    }
+    box.classList.add("quotes--single");
+    nav.hidden = false;
+    nav.addEventListener("click", function (e) {
+      var b = e.target.closest(".quotes__btn");
+      if (b) show(i + Number(b.dataset.step));
+    });
+    show(0);
+  })();
+</script>
