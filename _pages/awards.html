@@ -1,0 +1,23 @@
+---
+layout: single
+title: "Awards"
+permalink: /awards/
+author_profile: true
+---
+{% comment %} Entries come from _data/awards.yml. {% endcomment %}
+{% include base_path %}
+
+<table class="awards">
+  <tbody>
+  {% for a in site.data.awards %}
+    <tr>
+      <td class="awards__year">{{ a.year }}</td>
+      <td>
+        <strong>{{ a.award }}</strong>
+        {% if a.detail %}<br><span class="awards__detail">{{ a.detail }}</span>{% endif %}
+        {% if a.paper %}<a class="awards__paper" href="{{ base_path }}/publications/#{{ a.paper | slugify }}">paper</a>{% endif %}
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>

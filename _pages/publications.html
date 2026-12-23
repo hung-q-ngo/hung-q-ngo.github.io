@@ -1,0 +1,64 @@
+---
+layout: single
+title: "Publications"
+permalink: /publications/
+author_profile: true
+redirect_from:
+  - /publications.html
+---
+{% comment %}
+  Generated from the BibTeX file configured in _config.yml (publications.bibfile)
+  by _plugins/bib_publications.rb. Do not list papers here; edit the .bib instead.
+{% endcomment %}
+{% include base_path %}
+{% assign pubs = site.data.publications %}
+
+<p>There may be discrepancies between the electronic and printed versions of papers.
+A BibTeX file with all entries is <a href="{{ base_path }}/{{ site.publications.bibfile }}">here</a>.</p>
+
+<div class="pub-filters" role="group" aria-label="Filter publications by type">
+  <button type="button" data-filter="all" aria-pressed="true">All<span class="pub-count">{{ pubs.size }}</span></button>
+  {% for c in site.data.publication_categories %}
+  <button type="button" data-filter="{{ c.id }}" aria-pressed="false">{{ c.title }}<span class="pub-count">{{ c.count }}</span></button>
+  {% endfor %}
+</div>
+
+{% assign current_year = nil %}
+{% for p in pubs %}
+  {% if p.year != current_year %}
+    {% unless forloop.first %}</ul>{% endunless %}
+    <h2 class="pub-year" data-year="{{ p.year }}">{% if p.year > 0 %}{{ p.year }}{% else %}Undated{% endif %}</h2>
+    <ul class="pub-list">
+    {% assign current_year = p.year %}
+  {% endif %}
+  <li class="pub" id="{{ p.key | slugify }}" data-category="{{ p.category }}" data-year="{{ p.year }}">
+    <span class="badge badge--muted">{{ p.category_label }}</span>
+    {% if p.award %}<span class="badge">{{ p.award }}</span>{% endif %}
+    <span class="pub__title">{{ p.title }}</span>
+    <span class="pub__authors">{{ p.authors }}</span>
+    <span class="pub__venue">{{ p.venue }}</span>
+    {% if p.webnote %}<span class="pub__note">{{ p.webnote }}</span>{% endif %}
+    <div class="pub__links">
+      {% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+      <details class="pub__bib"><summary>BibTeX</summary><pre>{{ p.bibtex }}</pre></details>
+    </div>
+  </li>
+  {% if forloop.last %}</ul>{% endif %}
+{% endfor %}
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.pub-filters button');
+    function apply(filter) {
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filter === filter); });
+      document.querySelectorAll('.pub').forEach(function (li) {
+        li.hidden = filter !== 'all' && li.dataset.category !== filter;
+      });
+      document.querySelectorAll('.pub-year').forEach(function (h) {
+        var list = h.nextElementSibling;
+        h.hidden = list.querySelectorAll('.pub:not([hidden])').length === 0;
+      });
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.filter); }); });
+  })();
+</script>

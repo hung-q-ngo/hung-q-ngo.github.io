@@ -1,0 +1,73 @@
+# Awards and honors, newest first (taken from the "Awards and Honors" section of CV/hqn-cv.tex).
+# Fields: year (text), award, detail (optional, HTML allowed), paper (optional: a key in
+# CV/HungNgo.bib; links to that entry on the Publications page).
+
+- year: "2026"
+  award: Alberto Mendelzon Test of Time Award
+  detail: 'PODS 2016, “FAQ: Questions Asked Frequently”'
+  paper: pods161
+- year: "2025"
+  award: ACM Distinguished Member
+- year: "2025"
+  award: Alberto Mendelzon Test of Time Award
+  detail: 'PODS 2015, “A Resolution-based Framework for Joins: Worst-case and Beyond”'
+  paper: pods15
+- year: "2022"
+  award: Alberto Mendelzon Test of Time Award
+  detail: 'PODS 2012, “Worst-case Optimal Join Algorithms”'
+  paper: nprr
+- year: "2022"
+  award: Best Paper Award
+  detail: 'PODS 2022, “Convergence of Datalog over (Pre-) Semirings”'
+  paper: DBLP:conf/pods/Khamis0PSW22
+- year: "2022"
+  award: ACM SIGMOD Research Highlights Award
+  detail: 'SIGMOD Record 2022, “Datalog in Wonderland”'
+  paper: DBLP:journals/sigmod/KhamisNPSW22
+- year: "2019"
+  award: Best Paper Award
+  detail: 'ICDT 2019, “Counting Triangles under Updates in Worst-Case Optimal Time”'
+  paper: DBLP:conf/icdt/KaraNNOZ19
+- year: "2018"
+  award: Gems of PODS
+  detail: 'PODS 2018, “Worst-case Optimal Join Algorithms: Techniques, Results, and Open Problems”'
+  paper: joingems
+- year: "2016"
+  award: ACM SIGMOD Research Highlights Award
+  detail: 'SIGMOD Record 2017, “Juggling Functions Inside a Database”'
+  paper: DBLP:journals/sigmod/Khamis0R17
+- year: "2016"
+  award: Best Paper Award
+  detail: 'PODS 2016, “FAQ: Questions Asked Frequently”'
+  paper: pods161
+- year: "2016"
+  award: CSE Sustained Teaching Excellence Award
+  detail: 'SUNY Buffalo'
+- year: "2012"
+  award: Best Paper Award
+  detail: 'PODS 2012, “Worst-case Optimal Join Algorithms”'
+  paper: nprr
+- year: "2008"
+  award: Best Paper Award
+  detail: 'COCOON 2008, “A Linear Programming Duality Approach to Analyzing Strictly Nonblocking <i>d</i>-ary Multilog Networks under General Crosstalk Constraints”'
+  paper: cocoon2008
+- year: "2005"
+  award: Exceptional Scholar (Young Investigator) Award
+  detail: 'SUNY Buffalo'
+- year: "2004–2009"
+  award: NSF CAREER Award
+- year: "2002–2003"
+  award: Outstanding Teacher Awards
+  detail: 'Fall 2002, Spring 2003, Fall 2003; by the Graduate Student Association of the Department of Computer Science & Engineering, SUNY Buffalo'
+- year: "2000–2001"
+  award: Guidant Fellowship for outstanding achievement
+  detail: 'One fellowship was awarded by the Department of Computer Science and Engineering, University of Minnesota'
+- year: "1990"
+  award: First prize
+  detail: 'Ho Chi Minh City Mathematical Olympiad'
+- year: "1989–1990"
+  award: Various prizes
+  detail: 'Vietnamese Mathematical Olympiads'
+- year: "1988"
+  award: Second prize
+  detail: 'Ho Chi Minh City Physics Olympiad (no first prize awarded)'

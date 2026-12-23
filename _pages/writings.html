@@ -1,0 +1,35 @@
+---
+layout: single
+title: "Writings"
+permalink: /writings/
+author_profile: true
+redirect_from:
+  - /blog/
+  - /year-archive/
+---
+{% comment %}
+  Writings published elsewhere come from _data/writings.yml (newest first).
+  Posts written on this site go in _posts/YYYY-MM-DD-some-title.md (see _drafts/
+  for a template); they are listed below the writings when there are any.
+{% endcomment %}
+{% include base_path %}
+
+<ul class="writings">
+{% for w in site.data.writings %}
+  <li class="writing">
+    <span class="writing__date">{{ w.date }}</span>
+    <div>
+      {% if w.url %}<a class="writing__title" href="{{ w.url }}">{{ w.title }}</a>{% else %}<span class="writing__title">{{ w.title }}</span>{% endif %}
+      {% if w.venue %}<span class="writing__venue">{% if w.venue_url %}<a href="{{ w.venue_url }}">{{ w.venue }}</a> (full issue){% else %}{{ w.venue }}{% endif %}</span>{% endif %}
+      {% if w.note %}<span class="writing__note">{{ w.note }}</span>{% endif %}
+    </div>
+  </li>
+{% endfor %}
+</ul>
+
+{% if site.posts.size > 0 %}
+<h2 class="archive__subtitle">Posts on this site</h2>
+{% for post in site.posts %}
+  {% include archive-single.html %}
+{% endfor %}
+{% endif %}

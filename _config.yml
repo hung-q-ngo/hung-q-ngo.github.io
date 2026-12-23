@@ -1,9 +1,210 @@
-# Site settings
-name: Hung Q. Ngo's Homepage
-description: > # this means to ignore newlines until "baseurl:"
-    This is Hung Q. Ngo's personal homepage.
-baseurl: "" # the subpath of your site, e.g. /blog/
-url: "http://www.cse.buffalo.edu/~hungngo" # the base hostname & protocol for your site
+# Site settings for Hung Q. Ngo's homepage (Academic Pages / Minimal Mistakes theme).
+# This file is NOT reloaded by `jekyll serve`; restart the server after editing it.
 
-# Build settings
+# Basic Site Settings
+locale                   : "en-US"
+site_theme               : "air" # "default", "air", "sunrise", "mint", "dirt", "contrast"
+title                    : "Hung Q. Ngo"
+subtitle                 : "Ngô Quang Hưng"  # shown under the title at the top left
+title_separator          : "-"
+name                     : &name "Hung Q. Ngo"
+description              : &description "Hung Q. Ngo's homepage: research, publications, and students."
+url                      : https://hung-q-ngo.github.io
+baseurl                  : ""
+repository               : "hung-q-ngo/hung-q-ngo.github.io"
+
+# Sidebar author profile (blank fields are hidden). Edit /_includes/author-profile.html for more.
+author:
+  avatar           : "profile.jpg"  # in /images/
+  name             : "Hung Q. Ngo"
+  pronouns         :
+  bio              : "VP Research"
+  location         :
+  employer         : "RelationalAI"
+  uri              :
+  email            : # left blank on purpose; the front page has an obfuscated address
+  arxiv            :
+  googlescholar    :
+  orcid            :
+  semantic         :
+  researchgate     :
+  github           :
+  linkedin         : "hungqngo"
+  bluesky          :
+  twitter          :
+  mastodon         :
+  youtube          :
+
+# Publications page: generated from the BibTeX file by _plugins/bib_publications.rb.
+# Add an entry to CV/HungNgo.bib and it appears on the page on the next build.
+publications:
+  bibfile: CV/HungNgo.bib
+  # Optional: categories are taken from the CV's \nocite<category>{key} lists when the key is
+  # cited there; otherwise from the BibTeX type (article, inproceedings, incollection, ...).
+  cv_tex: CV/hqn-cv.tex
+  # Your own name, in the spellings used in the .bib; matching names are shown in bold.
+  highlight_author: ["Hung Q. Ngo", "Hung Ngo", "Hung Quang Ngo", "H. Q. Ngo", "Hung Q Ngo"]
+  # Category ids (the multibib names used in the CV), in display order, with the filter
+  # heading (title) and the per-entry badge (label).
+  categories:
+    preprint: { title: "Preprints",                  label: "Preprint" }
+    article:  { title: "Journal Articles",           label: "Journal" }
+    conf:     { title: "Conference Papers",          label: "Conference" }
+    book:     { title: "Books",                      label: "Book" }
+    bc:       { title: "Book Chapters",              label: "Book chapter" }
+    workshop: { title: "Workshops and Other Venues", label: "Workshop" }
+    thesis:   { title: "Theses and Abstracts",       label: "Thesis / abstract" }
+  # Bib keys never shown on the website (duplicates / superseded / not in the CV).
+  exclude:
+    - ANS-FD-journal
+    - PANDA-JACM
+    - ahmet-icdt
+    - boolean-tensor
+    - epsilon7
+    - ngo:auto2001
+    - wang-ngo-jiang-2007:toc
+
+# Site Settings
+teaser                   :
+breadcrumbs              : false
+words_per_minute         : 160
+future                   : true
+read_more                : "disabled"
+talkmap_link             : false
+comments:
+  provider               : # false (default), "disqus", "discourse", "facebook", "staticman", "custom"
+atom_feed:
+  hide                   : false
+  path                   : # blank (default) uses feed.xml
+
+# SEO Related
+google_site_verification :
+bing_site_verification   :
+yandex_site_verification :
+
+social:
+  type                   : Person
+  name                   :
+  links:
+    - "https://www.linkedin.com/in/hungqngo"
+
+# Analytics
+analytics:
+  provider               : "false"
+
+# Reading Files
+include:
+  - .htaccess
+  - _pages
+exclude:
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .github
+  - .jekyll-assets-cache
+  - .sass-cache
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
+  - CHANGELOG
+  - config
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - local
+  - log
+  - node_modules
+  - package.json*
+  - Rakefile
+  - README.md
+  - tmp
+  - vendor
+  # LaTeX build products and sources of the CV (the PDF and the .bib are still published)
+  - CV/Makefile
+  - CV/*.tex
+  - CV/*.aux
+  - CV/*.bbl
+  - CV/*.blg
+  - CV/*.log
+  - CV/*.out
+  - CV/*.fls
+  - CV/*.fdb_latexmk
+  - CV/*.synctex.gz
+keep_files:
+  - .git
+  - .svn
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+# Conversion
 markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
+# Markdown Processing
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  header_links: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+# Defaults
+defaults:
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: false
+      share: true
+      related: true
+  # _pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+# Sass/SCSS
+sass:
+  sass_dir: _sass
+  style: compressed
+
+# Outputting
+permalink: /:categories/:title/
+timezone: Etc/UTC
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-gist
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jemoji
+
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+# HTML Compression
+compress_html:
+  clippings: all
+  comments: ["<!-- ", " -->"]
+  ignore:
+    envs: development

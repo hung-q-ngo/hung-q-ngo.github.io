@@ -1,0 +1,26 @@
+---
+layout: single
+title: "Students"
+permalink: /students/
+author_profile: true
+redirect_from:
+  - /students.html
+---
+{% comment %} Rows come from _data/students.csv; the first line is the header. {% endcomment %}
+
+<p>Students whom I have had the privilege to advise.</p>
+
+<table>
+  <thead>
+    <tr>
+    {% for col in site.data.students.first %}<th>{{ col[0] | strip }}</th>{% endfor %}
+    </tr>
+  </thead>
+  <tbody>
+    {% for row in site.data.students %}
+    <tr>
+      {% for col in row %}<td>{{ col[1] | strip }}</td>{% endfor %}
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>

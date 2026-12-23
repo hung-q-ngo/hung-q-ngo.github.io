@@ -1,0 +1,254 @@
+/* ==========================================================================
+   Site-specific styles (publications list, badges, front page quotes)
+   ========================================================================== */
+
+/* Theme-neutral lines and fills: translucent gray reads well on any light or
+   dark theme background (the air theme's border color is a dark navy). */
+$soft-line: rgba(128, 128, 128, 0.35);
+$soft-fill: rgba(128, 128, 128, 0.16);
+
+.badge {
+  display: inline-block;
+  padding: 0.1em 0.55em;
+  margin-right: 0.35em;
+  border-radius: 999px;
+  font-size: 0.72em;
+  font-weight: 600;
+  line-height: 1.6;
+  vertical-align: 0.1em;
+  color: #fff;
+  background: var(--global-base-color);
+  white-space: nowrap;
+
+  &--warning { background: #c77700; }
+  &--muted {
+    color: var(--global-text-color);
+    background: $soft-fill;
+    font-weight: 500;
+  }
+}
+
+/* Publications ------------------------------------------------------------ */
+
+.pub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin: 0.5em 0 1.5em;
+
+  button {
+    font: inherit;
+    font-size: 0.75em;
+    padding: 0.3em 0.8em;
+    border: 1px solid $soft-line;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--global-text-color);
+    cursor: pointer;
+
+    &[aria-pressed="true"] {
+      background: var(--global-base-color);
+      border-color: var(--global-base-color);
+      color: #fff;
+    }
+  }
+
+  .pub-count { opacity: 0.7; margin-left: 0.25em; }
+}
+
+.pub-year {
+  margin: 1.6em 0 0.4em;
+  padding-bottom: 0.2em;
+  border-bottom: 1px solid $soft-line;
+}
+
+.pub-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pub {
+  margin: 0 0 1.1em;
+  font-size: 0.85em;
+  line-height: 1.5;
+
+  &__title { font-weight: 600; }
+  &__authors, &__venue { display: block; }
+  &__venue { opacity: 0.8; }
+  &__note { display: block; font-size: 0.95em; }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35em;
+    margin-top: 0.25em;
+
+    a, summary {
+      font-size: 0.8em;
+      padding: 0 0.6em;
+      border: 1px solid $soft-line;
+      border-radius: 4px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    summary { list-style: none; display: inline-block; }
+    summary::-webkit-details-marker { display: none; }
+  }
+
+  &__bib[open] { flex-basis: 100%; }
+  &__bib {
+    pre {
+      margin: 0.4em 0 0;
+      font-size: 0.75em;
+      white-space: pre-wrap;
+    }
+  }
+}
+
+/* Front page ------------------------------------------------------------- */
+
+.home-section { margin-top: 2em; }
+
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1em;
+  margin-top: 1em;
+}
+
+.quote {
+  display: flex;
+  gap: 0.9em;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0.9em 1em;
+  border: 1px solid $soft-line;
+  border-radius: 6px;
+  font-size: 0.8em;
+
+  img {
+    flex: none;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  blockquote {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-style: italic;
+  }
+  figcaption { margin-top: 0.4em; font-style: normal; }
+}
+
+/* Sidebar: professional information (see _includes/professional-info.html) */
+
+.author__urls li.author__info {
+  margin: 0 0 0.7em;
+  line-height: 1.45;
+  white-space: normal;
+
+  &--first {
+    margin-top: 0.8em;
+    padding-top: 0.8em;
+    border-top: 1px solid $soft-line;
+  }
+
+  // the theme makes sidebar links blocks; keep these inline, inside the text
+  a {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    font-size: inherit;
+    color: var(--global-link-color);
+  }
+
+  ul {
+    margin: 0.25em 0 0 1.4em;
+    padding: 0;
+    list-style: disc;
+  }
+  ul li {
+    margin: 0 0 0.15em;
+    font-size: 1em;
+    white-space: normal;
+  }
+
+  code {
+    font-size: 0.9em;
+    padding: 0 0.2em;
+  }
+  .badge { margin-left: 0.2em; }
+}
+
+/* Awards page */
+
+table.awards {
+  display: table;
+  font-size: 0.9em;
+  border: 0;
+
+  td {
+    border: 0;
+    border-bottom: 1px solid $soft-line;
+  }
+
+  td { vertical-align: top; }
+  .awards__year {
+    width: 7.5em;
+    white-space: nowrap;
+    font-weight: 600;
+  }
+  .awards__detail { opacity: 0.85; }
+  .awards__paper {
+    margin-left: 0.4em;
+    padding: 0 0.5em;
+    font-size: 0.8em;
+    border: 1px solid $soft-line;
+    border-radius: 4px;
+    text-decoration: none;
+  }
+}
+
+/* Writings page */
+
+.writings {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.writing {
+  display: flex;
+  gap: 1em;
+  padding: 0.6em 0;
+  border-bottom: 1px solid $soft-line;
+  font-size: 0.9em;
+  line-height: 1.5;
+
+  &__date {
+    flex: 0 0 6.5em;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  &__title { font-weight: 600; }
+  &__venue, &__note { display: block; opacity: 0.85; }
+  &__venue { font-style: italic; }
+  .badge { margin-left: 0.35em; }
+}
+
+/* Top-left name with the Vietnamese name underneath (site.subtitle) */
+
+.masthead__menu-item--lg > a {
+  padding: 0.2rem 0;   // less padding so the extra line keeps the menu bar height
+  line-height: 1.2;
+}
+
+.masthead__subtitle {
+  display: block;
+  font-size: 0.72em;
+  font-weight: 400;
+}

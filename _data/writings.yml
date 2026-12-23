@@ -1,0 +1,48 @@
+# Writings listed on the Writings page (/writings/), newest first.
+#
+# Fields (only title and date are required):
+#   title:        title as published
+#   date:         shown as written, e.g. "2016-02" or "Feb 2016"
+#   url:          link to the article; leave out and the title is shown unlinked.
+#                 PDFs hosted on this site go in files/writings/.
+#   venue:        where it appeared
+#   venue_url:    optional link for the venue (e.g. the full magazine issue)
+#   note:         one line of extra context
+
+- title: "Vượt định kiến bằng Lăng ba vi bộ"
+  date: "Feb 2017"
+  venue: "Epsilon, issue 13"
+  venue_url: "https://epsilonvn.github.io/archives/epsilon_vol13_2017February.pdf"
+  url: "/files/writings/epsilon-13-2017-lang-ba-vi-bo.pdf"
+  note: "A version of an essay first posted on procul.org in 2008."
+
+- title: "Bất đẳng thức không-Shannon"
+  date: "Aug 2016"
+  venue: "Epsilon, issue 10"
+  venue_url: "https://epsilonvn.github.io/archives/epsilon_vol10_2016August.pdf"
+  url: "/files/writings/epsilon-10-2016-bdt-khong-shannon.pdf"
+  note: "Sequel to the Shannon-type inequalities article in issue 7."
+
+- title: "Bất đẳng thức kiểu Shannon và vài ứng dụng"
+  date: "Feb 2016"
+  venue: "Epsilon, issue 7"
+  venue_url: "https://epsilonvn.github.io/archives/epsilon_vol07_2016February.pdf"
+  url: "/files/writings/epsilon-07-2016-bdt-kieu-shannon.pdf"
+
+- title: "Tính duy lý của hàm độc tài"
+  date: "Dec 2015"
+  venue: "Epsilon, issue 6"
+  venue_url: "https://epsilonvn.github.io/archives/Epsilon_vol06_2015December.pdf"
+  url: "/files/writings/epsilon-06-2015-ham-doc-tai.pdf"
+
+- title: "Vĩnh thức"
+  date: "Jun 2015"
+  venue: "Epsilon, issue 3"
+  venue_url: "https://epsilonvn.github.io/archives/epsilon_vol03_2015June.pdf"
+  url: "/files/writings/epsilon-03-2015-vinh-thuc.pdf"
+
+- title: "Nghịch đảo Möbius"
+  date: "Apr 2015"
+  venue: "Epsilon, issue 2"
+  venue_url: "https://epsilonvn.github.io/archives/epsilon_vol02_2015April.pdf"
+  url: "/files/writings/epsilon-02-2015-nghich-dao-mobius.pdf"

@@ -1,0 +1,22 @@
+# Links in the top navigation bar, in order.
+main:
+  - title: "Awards"
+    url: /awards/
+
+  - title: "Talks"
+    url: /talks/
+
+  - title: "Writings"
+    url: /writings/
+
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Services"
+    url: /services/
+
+  - title: "Students"
+    url: /students/
+
+  - title: "CV"
+    url: /CV/hqn-cv.pdf
