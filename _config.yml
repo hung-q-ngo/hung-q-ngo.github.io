@@ -164,7 +164,8 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: true
+      permalink: /writings/:title/   # file _posts/YYYY-MM-DD-name.html -> /writings/name/
+      author_profile: false          # no left sidebar on blog entries
       read_time: true
       comments: false
       share: true

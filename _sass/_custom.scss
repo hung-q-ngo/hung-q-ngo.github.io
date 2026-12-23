@@ -252,3 +252,53 @@ table.awards {
   font-size: 0.72em;
   font-weight: 400;
 }
+
+/* Archived writings (writings/*.html) */
+
+.archived-note {
+  font-size: 0.85em;
+  opacity: 0.85;
+  border-left: 3px solid $soft-line;
+  padding-left: 0.8em;
+}
+
+.archived-post {
+  img.aligncenter { display: block; margin: 0.5em auto; }
+  table { display: table; width: auto; margin: 1em auto; border: 0; }
+  td { border: 0; vertical-align: top; text-align: center; }
+  pre { white-space: pre-wrap; }
+}
+
+.archived-post {
+  .wp-caption { max-width: 240px; font-size: 0.8em; text-align: center; }
+  .wp-caption img { display: block; margin: 0 auto 0.3em; }
+  .alignleft  { float: left;  margin: 0.3em 1.2em 0.8em 0; }
+  .alignright { float: right; margin: 0.3em 0 0.8em 1.2em; }
+  .wp-caption-text { margin: 0; opacity: 0.85; }
+  &::after { content: ""; display: table; clear: both; }
+}
+
+/* A menu item stays highlighted on pages under it (e.g. an article under
+   /writings/), but is only unclickable on the exact page it links to. */
+.masthead__menu-item.selected.ancestor a {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* Blog entries (_posts): no sidebar; the text spans the full page width,
+   lined up with the masthead. */
+.page.page--post,
+.page__related.page--post {
+  float: none;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Table header rows: the theme paints them dark blue (in light and dark mode),
+   so the header text must be white to be readable. */
+thead th {
+  color: #fff;
+}

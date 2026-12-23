@@ -1,4 +1,6 @@
-# Writings listed on the Writings page (/writings/), newest first.
+# Writings published elsewhere, listed on the Writings page (/writings/) under
+# "Published elsewhere", newest first. Blog entries are not listed here: they
+# are files in _posts/ and appear under "Blog" automatically.
 #
 # Fields (only title and date are required):
 #   title:        title as published

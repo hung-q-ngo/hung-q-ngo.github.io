@@ -1,0 +1,75 @@
+# Talks listed on the Talks page (/talks/), newest first. Shown like the
+# publication list: bold title, venue line, then link buttons.
+#
+# Fields (title is required):
+#   title:  talk title
+#   venue:  where/when it was given; Markdown, so links work: [Name](url)
+#   links:  buttons under the entry, each with a label and a url
+
+- title: "Worst-Case Optimal Joins: Everything You Always Wanted to Know (But Were Afraid to Ask)"
+  venue: "[NorCal DB Day 2026](https://norcaldb.github.io/)"
+  links:
+    - { label: "slides", url: "/slides/norcaldb-2026-wcoj.pdf" }
+
+- title: "Polytime Convergence of Datalog° over p-stable Semirings"
+  venue: "[Dagstuhl Seminar 25081 on Semirings in Databases, Automata, and Logic](https://www.dagstuhl.de/25081), Feb 2025"
+  links:
+    - { label: "slides", url: "/CV/datalogo-convergence.pdf" }
+
+- title: "In Theory In Practice"
+  venue: "[PODS 2024 Special Event: Unlocking the Secrets: Bridging Theory and Practice](https://2024.sigmod.org/pods_special.shtml)"
+  links:
+    - { label: "slides", url: "https://2024.sigmod.org/3_Hung_Ngo.pdf" }
+
+- title: "Query Optimization and Evaluation 1: Output Size Bounds and Information Theory"
+  venue: "Tutorial at the [“Logic and Algorithms in Database Theory and AI” Boot Camp](https://simons.berkeley.edu/workshops/logic-algorithms-database-theory-ai-boot-camp#simons-tabs), Simons Institute, 2023"
+  links:
+    - { label: "video", url: "https://www.youtube.com/watch?v=6ujUAIvw0S4" }
+    - { label: "slides", url: "https://simons.berkeley.edu/sites/default/files/2023-09/LADT23-BC%20Hung%20Ngo%20Slides%201.pdf" }
+
+- title: "Query Optimization and Evaluation 2: Worst-Case Optimal Join Algorithms"
+  venue: "Tutorial at the [“Logic and Algorithms in Database Theory and AI” Boot Camp](https://simons.berkeley.edu/workshops/logic-algorithms-database-theory-ai-boot-camp#simons-tabs), Simons Institute, 2023"
+  links:
+    - { label: "video", url: "https://www.youtube.com/watch?v=bdeb6mYDWcI" }
+    - { label: "slides", url: "https://simons.berkeley.edu/sites/default/files/2023-09/LADT23-BC%20Hung%20Ngo%20Slides%202.pdf" }
+
+- title: "Query Optimization and Evaluation 3: Variable Elimination and Tensor Decomposition"
+  venue: "Tutorial at the [“Logic and Algorithms in Database Theory and AI” Boot Camp](https://simons.berkeley.edu/workshops/logic-algorithms-database-theory-ai-boot-camp#simons-tabs), Simons Institute, 2023"
+  links:
+    - { label: "video", url: "https://www.youtube.com/watch?v=-9LWpmqs-MM" }
+    - { label: "slides", url: "https://simons.berkeley.edu/sites/default/files/2023-09/LADT23-BC%20Hung%20Ngo%20Slides%203.pdf" }
+
+- title: "An Information Theoretic Approach to Estimating Query Size Bounds"
+  venue: "[Dagstuhl Seminar on Algorithmic Aspects of Information Theory](https://www.dagstuhl.de/en/program/calendar/semhp/?semnr=22301), 2022; [Online Seminar on Algorithmic Aspects of Information Theory](https://www.lirmm.fr/~romashchen/seminar-aait.html), 2023"
+
+- title: "On an Information Theoretic Approach to Cardinality Estimation"
+  venue: "Keynote talk at [ICDT 2022](https://conferences.inf.ed.ac.uk/edbticdt2022/); [Sky Computing](https://sky.cs.berkeley.edu/) Database Seminar, UC Berkeley, Oct 2022"
+  links:
+    - { label: "video", url: "https://www.youtube.com/watch?v=hEGpRIPRyWk&list=PL-d3yqkWNfo-ismmYrifP_y4suUDTICU_" }
+
+- title: "Answering (Functional Aggregate) Queries via Tensor Decomposition"
+  venue: "[Northeastern Data Lab Seminar](https://db.khoury.northeastern.edu/activities/), Summer–Fall 2020"
+
+- title: "Relational optimization"
+  venue: "Keynote talk at [Emerging challenges in databases and AI research](http://dbai2019.imfd.cl/#)"
+
+- title: "Machine Learning on Relational Data: a Different Take"
+  venue: "[Jon Postel Distinguished Lecture Series](https://www.cs.ucla.edu/events/cs-201-jon-postel-distinguished-lecture-machine-learning-on-relational-data-a-different-take-hung-ngo-relational-ai-inc/), Computer Science Department, UCLA, Nov 6th, 2018"
+  links:
+    - { label: "video", url: "https://www.youtube.com/watch?v=5Wd94n2WLks" }
+
+- title: "Worst-case optimal join algorithms: techniques, results, and open problems"
+  venue: "Gems of PODS talk at [PODS 2018](https://sigmod2018.org/); keynote at [AMW 2018](http://www.amw2018.co/keynotes.html); lunch seminar at UC Berkeley; GraphDB group at LinkedIn"
+  links:
+    - { label: "video", url: "https://www.youtube.com/watch?v=FmDsIVPCAbI" }
+    - { label: "slides (pptx)", url: "http://www.cse.buffalo.edu/~hungngo/papers/wcoj-gems.pptx" }
+
+- title: "Shannon-type inequalities, submodular width, and disjunctive datalog"
+  venue: "Keynote at [HIGHLIGHTS 2017](http://highlights-conference.org/london/): Highlights of Logic, Games, & Automata"
+  links:
+    - { label: "slides", url: "http://www.cse.buffalo.edu/~hungngo/papers/long-panda-slides.pdf" }
+
+- title: "Functional Aggregate Queries are FAQs"
+  venue: "Seminar talk at Univ. of Wisconsin, UCSD, Oxford Univ., Univ. of Washington, Stanford"
+  links:
+    - { label: "slides", url: "http://www.cse.buffalo.edu/~hungngo/papers/faq-insideout.pdf" }

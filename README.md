@@ -20,6 +20,7 @@ Then open <http://localhost:4000>. Restart the server after editing `_config.yml
 | Publications | generated from `CV/HungNgo.bib` by `_plugins/bib_publications.rb`; the page template is `_pages/publications.html` |
 | Students | `_data/students.csv` |
 | PDFs (articles, etc.) | `files/` (e.g. `files/writings/`), linked as `/files/...` |
+| Blog entries | `_posts/YYYY-MM-DD-name.md` (or `.html`), served at `/writings/name/`; images in `images/writings/name/` |
 | Writings | `_data/writings.yml` for articles published elsewhere; `_posts/YYYY-MM-DD-title.md` for posts on this site (example in `_drafts/`) |
 | Top menu | `_data/navigation.yml` |
 | Sidebar, site settings | `_config.yml` |

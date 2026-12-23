@@ -1,0 +1,23 @@
+---
+layout: single
+title: "Talks"
+permalink: /talks/
+author_profile: true
+---
+{% comment %}
+  The talks come from _data/talks.yml (newest first); add a talk there.
+{% endcomment %}
+
+<ul class="pub-list talks">
+{% for t in site.data.talks %}
+  <li class="pub">
+    <span class="pub__title">{{ t.title }}</span>
+    {% if t.venue %}<span class="pub__venue">{{ t.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% endif %}
+    {% if t.links %}
+    <div class="pub__links">
+      {% for l in t.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+    </div>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>

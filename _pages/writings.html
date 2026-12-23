@@ -8,12 +8,30 @@ redirect_from:
   - /year-archive/
 ---
 {% comment %}
-  Writings published elsewhere come from _data/writings.yml (newest first).
-  Posts written on this site go in _posts/YYYY-MM-DD-some-title.md (see _drafts/
-  for a template); they are listed below the writings when there are any.
+  Blog: entries are files in _posts/YYYY-MM-DD-name.md (or .html), newest first;
+  see _drafts/example-post.md. Optional front matter shown here: excerpt,
+  originally_on (where an archived entry first appeared), note.
+  Published elsewhere: _data/writings.yml.
 {% endcomment %}
 {% include base_path %}
 
+{% if site.posts.size > 0 %}
+<h2 class="archive__subtitle">Blog</h2>
+<ul class="writings">
+{% for post in site.posts %}
+  <li class="writing">
+    <span class="writing__date">{{ post.date | date: "%b %Y" }}</span>
+    <div>
+      <a class="writing__title" href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+      {% if post.originally_on %}<span class="writing__venue">{{ post.originally_on }}</span>{% endif %}
+      {% if post.note %}<span class="writing__note">{{ post.note }}</span>{% elsif post.excerpt %}<span class="writing__note">{{ post.excerpt | strip_html | truncatewords: 40 }}</span>{% endif %}
+    </div>
+  </li>
+{% endfor %}
+</ul>
+{% endif %}
+
+<h2 class="archive__subtitle">Published elsewhere</h2>
 <ul class="writings">
 {% for w in site.data.writings %}
   <li class="writing">
@@ -26,10 +44,3 @@ redirect_from:
   </li>
 {% endfor %}
 </ul>
-
-{% if site.posts.size > 0 %}
-<h2 class="archive__subtitle">Posts on this site</h2>
-{% for post in site.posts %}
-  {% include archive-single.html %}
-{% endfor %}
-{% endif %}
