@@ -9,6 +9,7 @@ subtitle                 : "Ngô Quang Hưng"  # shown under the title at the to
 title_separator          : "-"
 name                     : &name "Hung Q. Ngo"
 description              : &description "Hung Q. Ngo's homepage: research, publications, and students."
+og_image                 : "profile.jpg"   # preview image when the site is shared (in /images/)
 url                      : https://hung-q-ngo.github.io
 baseurl                  : ""
 repository               : "hung-q-ngo/hung-q-ngo.github.io"
@@ -24,8 +25,9 @@ author:
   uri              :
   email            : # left blank on purpose; the front page has an obfuscated address
   arxiv            :
-  googlescholar    :
-  orcid            :
+  googlescholar    : "https://scholar.google.com/citations?user=srP2ANoAAAAJ&hl=en"
+  dblp             : "https://dblp.uni-trier.de/pers/hd/n/Ngo_0001:Hung_Q="
+  orcid            : "https://orcid.org/0000-0002-3498-4744"
   semantic         :
   researchgate     :
   github           :

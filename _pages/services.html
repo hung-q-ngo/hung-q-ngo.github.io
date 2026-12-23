@@ -8,13 +8,14 @@ author_profile: true
 
 {% for s in site.data.services %}
 <h2>{{ s.section }}</h2>
+{% if s.note %}<p class="services__note">{{ s.note }}</p>{% endif %}
 <table class="awards services">
   <tbody>
   {% for i in s.items %}
     <tr>
-      <td class="awards__year">{{ i.year }}</td>
+      <td class="awards__year">{{ i.year | replace: ", ", "<br>" }}</td>
       <td>
-        <strong>{{ i.role }}</strong>,
+        <strong>{{ i.role }}</strong>{% if i.what %},{% endif %}
         {% if i.url %}<a href="{{ i.url }}">{{ i.what }}</a>{% else %}{{ i.what }}{% endif %}
       </td>
     </tr>

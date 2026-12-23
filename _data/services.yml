@@ -1,7 +1,8 @@
 # Entries for the Services page (/services/), grouped into sections, newest first
 # within each section. Taken from the CV's "Selected Professional Activities".
 #
-# Item fields (role and what are required):
+# Section fields: section (heading), optional note (a line under the heading).
+# Item fields (only role is required):
 #   year:  shown in the left column, e.g. "2023" or "2010–2015"
 #   role:  e.g. "TPC member", "PC chair"
 #   what:  the venue, journal or organization
@@ -83,3 +84,27 @@
     - year: ""
       role: "Panelist"
       what: "Several NSF panels"
+
+- section: "Departmental service"
+  note: "Department of Computer Science and Engineering, SUNY Buffalo"
+  items:
+    - year: "2012–2015"
+      role: "Director of Graduate Studies"
+    - year: "2012–2015"
+      role: "CSE Executive Committee"
+    - year: "2012–2015"
+      role: "Alternate Member of SEAS Tenure Committee"
+    - year: "2001–2006, 2007–2012"
+      role: "Graduate Affairs Committee"
+    - year: "2002–2006, 2011–2012"
+      role: "Faculty Search Committee"
+    - year: "2002–2003, 2008–2010"
+      role: "Library Committee"
+    - year: "2006–2007"
+      role: "Undergraduate Affairs Committee"
+    - year: "2004–2005"
+      role: "Chair of the Colloquium Committee"
+    - year: "2003–2004"
+      role: "Internship Committee"
+    - year: "2001–2002"
+      role: "Facilities Committee"
