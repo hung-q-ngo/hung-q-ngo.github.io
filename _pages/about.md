@@ -27,6 +27,9 @@ I have received multiple [best paper awards and test-of-time awards](/awards/) a
 
 See [Publications](/publications/) for the full list.
 
+- Amir Shaikhha, Anna Herlihy, Hung Q. Ngo,
+  "*Efficient Datalog Processing in Recursive SQL*",
+  [[arXiv](https://arxiv.org/pdf/2612.37274)]
 - Mahmoud Abo Khamis, Xiao Hu, Hung Q. Ngo, Dan Suciu,
   "*Instance-Sensitive Query Evaluation Algorithms*",
   [[arXiv](https://arxiv.org/abs/2612.09217)]
