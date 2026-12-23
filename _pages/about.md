@@ -46,20 +46,20 @@ See [Publications](/publications/) for the full list.
   Proc. ACM Manag. Data ([PODS 2027](https://2027.sigmod.org/)),
   [[arXiv](https://arxiv.org/abs/2610.04062)]
 - Mahmoud Abo Khamis, Hung Q. Ngo, Dan Suciu,
-  "*Query Optimization and Evaluation via Information Theory: A Tutorial*",
-  PODS 2026 companion article to the tutorial,
+  "*Query Optimization and Evaluation via Information Theory*",
+  PODS Companion 2026 (companion article to the tutorial),
   [[arXiv](https://arxiv.org/abs/2604.04893)]
 - Mahmoud Abo Khamis, Hung Q. Ngo, Dan Suciu,
-  "*PANDAExpress: a Simpler and Faster PANDA Algorithm*",
-  Proc. ACM Manag. Data ([PODS 2026](https://2026.sigmod.org/)),
+  "*PANDAExpress: A Simpler and Faster PANDA Algorithm*",
+  Proc. ACM Manag. Data 4(2) ([PODS 2026](https://2026.sigmod.org/)),
   [[arXiv](https://arxiv.org/abs/2512.10217)]
 - Sungjin Im, Ben Moseley, Hung Q. Ngo, Kirk Pruhs,
   "*Efficient Algorithms for Cardinality Estimation and Conjunctive Query Evaluation With Simple Degree Constraints*",
-  [PODS 2025](https://2025.sigmod.org/),
+  Proc. ACM Manag. Data 3(2) ([PODS 2025](https://2025.sigmod.org/)),
   [[arXiv](https://arxiv.org/abs/2504.02770)]
 - Mahmoud Abo Khamis, Hung Q. Ngo, Dan Suciu,
   "*PANDA: Query Evaluation in Submodular Width*",
-  TheoretiCS 4 (2025),
+  TheoretiCS 4, Article 12 (2025),
   [[arXiv](https://arxiv.org/abs/2402.02001)]
 - Hung Q. Ngo, "*On an Information Theoretic Approach to Cardinality Estimation*",
   companion article to the keynote talk at ICDT 2022,
@@ -67,7 +67,7 @@ See [Publications](/publications/) for the full list.
 - <span class="badge">Best paper award</span>
   Mahmoud Abo Khamis, Hung Q. Ngo, Reinhard Pichler, Dan Suciu, and Yisu Remy Wang,
   "*Convergence of Datalog over (Pre-) Semirings*",
-  [PODS 2022](https://2022.sigmod.org/),
+  [PODS 2022](https://2022.sigmod.org/); journal version in J. ACM 71(2), 2024,
   [[arXiv](https://arxiv.org/abs/2105.14435)]
 - <span class="badge">Best paper award</span>
   Ahmet Kara, Hung Ngo, Milos Nikolic, Dan Olteanu, and Haozhe Zhang,
