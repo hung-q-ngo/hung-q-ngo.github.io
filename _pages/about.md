@@ -39,11 +39,11 @@ See [Publications](/publications/) for the full list.
   [[arXiv](https://arxiv.org/pdf/2609.06301)]
 - Vasileios Nakos, Hung Q. Ngo, Andreas Panayi,
   "*Listing Even Cycles Faster than the Submodular-Width Barrier*",
-  [PODS 2027](https://2027.sigmod.org/),
+  Proc. ACM Manag. Data ([PODS 2027](https://2027.sigmod.org/)),
   [[arXiv](https://arxiv.org/abs/2605.30564)]
 - Simon Frisk, Sungjin Im, Paraschos Koutris, Benjamin Moseley, Hung Ngo, Kirk Pruhs, Hangdong Zhao,
   "*Optimal Convergence of Iterative Methods for Datalog°*",
-  [PODS 2027](https://2027.sigmod.org/),
+  Proc. ACM Manag. Data ([PODS 2027](https://2027.sigmod.org/)),
   [[arXiv](https://arxiv.org/abs/2610.04062)]
 - Mahmoud Abo Khamis, Hung Q. Ngo, Dan Suciu,
   "*Query Optimization and Evaluation via Information Theory: A Tutorial*",
@@ -51,7 +51,7 @@ See [Publications](/publications/) for the full list.
   [[arXiv](https://arxiv.org/abs/2604.04893)]
 - Mahmoud Abo Khamis, Hung Q. Ngo, Dan Suciu,
   "*PANDAExpress: a Simpler and Faster PANDA Algorithm*",
-  [PODS 2026](https://2026.sigmod.org/),
+  Proc. ACM Manag. Data ([PODS 2026](https://2026.sigmod.org/)),
   [[arXiv](https://arxiv.org/abs/2512.10217)]
 - Sungjin Im, Ben Moseley, Hung Q. Ngo, Kirk Pruhs,
   "*Efficient Algorithms for Cardinality Estimation and Conjunctive Query Evaluation With Simple Degree Constraints*",
